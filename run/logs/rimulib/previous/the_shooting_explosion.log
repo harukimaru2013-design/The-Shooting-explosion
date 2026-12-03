@@ -1,0 +1,226 @@
+[12:56:54] [Render thread/INFO] Compiled spell shader rimulib:composite in 0 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader rimulib:bloom_down in 0 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader rimulib:bloom_up in 1 ms
+[12:56:55] [Render thread/INFO] Compiled spell shader the_shooting_explosion:explosion in 501 ms
+[12:57:17] [Render thread/INFO] Compiled spell shader rimulib:depth_copy in 1 ms
+[12:57:18] [Render thread/INFO] Spell FX diagnostic: 1920x1112 fx 1920x1112 depthFormat=0x1902 mainDepth=0.99468476 snapshotDepth=0.99468476 snapshotColor=[0.29411766, 0.38431373, 0.19215687] glError=0x0
+[12:57:18] [Render thread/INFO] First draw of spell shader explosion: 17 ms
+[12:57:18] [Render thread/INFO] Spell FX budget 69%
+[12:57:18] [Render thread/INFO] Spell FX budget 56%
+[12:57:19] [Render thread/INFO] Spell FX budget 50%
+[12:57:20] [Render thread/INFO] Spell FX gpu 15.2 ms at 48% budget
+[12:57:21] [Render thread/INFO] Spell FX budget 56%
+[12:57:21] [Render thread/INFO] Spell FX budget 63%
+[12:57:21] [Render thread/INFO] Spell FX budget 56%
+[12:57:22] [Render thread/INFO] Spell FX gpu 15.5 ms at 53% budget
+[12:57:22] [Render thread/INFO] Spell FX budget 31%
+[12:57:23] [Render thread/INFO] Spell FX budget 25%
+[12:57:23] [Render thread/INFO] Spell FX budget 31%
+[12:57:24] [Render thread/INFO] Spell FX budget 38%
+[12:57:24] [Render thread/INFO] Spell FX gpu 38.9 ms at 25% budget
+[12:57:24] [Render thread/INFO] Spell FX budget 25%
+[12:57:24] [Render thread/INFO] Spell FX budget 31%
+[12:57:25] [Render thread/INFO] Spell FX budget 38%
+[12:57:25] [Render thread/INFO] Spell FX budget 50%
+[12:57:25] [Render thread/INFO] Spell FX budget 69%
+[12:57:25] [Render thread/INFO] Spell FX budget 81%
+[12:57:25] [Render thread/INFO] Spell FX gpu 12.7 ms at 82% budget
+[12:57:25] [Render thread/INFO] Spell FX budget 88%
+[12:57:25] [Render thread/INFO] Spell FX budget 69%
+[12:57:26] [Render thread/INFO] Spell FX budget 81%
+[12:57:26] [Render thread/INFO] Spell FX budget 88%
+[12:57:26] [Render thread/INFO] Spell FX budget 31%
+[12:57:27] [Render thread/INFO] Spell FX gpu 8.2 ms at 39% budget
+[12:57:27] [Render thread/INFO] Spell FX budget 44%
+[12:57:27] [Render thread/INFO] Spell FX budget 31%
+[12:57:27] [Render thread/INFO] Spell FX budget 44%
+[12:57:28] [Render thread/INFO] Spell FX budget 25%
+[12:57:28] [Render thread/INFO] Spell FX budget 31%
+[12:57:28] [Render thread/INFO] Spell FX gpu 11.2 ms at 31% budget
+[12:57:29] [Render thread/INFO] Spell FX budget 44%
+[12:57:29] [Render thread/INFO] Spell FX budget 63%
+[12:57:29] [Render thread/INFO] Spell FX budget 75%
+[12:57:29] [Render thread/INFO] Spell FX budget 88%
+[12:57:29] [Render thread/INFO] Spell FX budget 94%
+[12:57:30] [Render thread/INFO] Spell FX gpu 6.6 ms at 92% budget
+[12:57:30] [Render thread/INFO] Spell FX budget 100%
+[12:57:30] [Render thread/INFO] Spell FX budget 69%
+[12:57:31] [Render thread/INFO] Spell FX budget 56%
+[12:57:31] [Render thread/INFO] Spell FX gpu 5.2 ms at 67% budget
+[12:57:31] [Render thread/INFO] Spell FX budget 69%
+[12:57:31] [Render thread/INFO] Spell FX budget 81%
+[12:57:31] [Render thread/INFO] Spell FX budget 88%
+[12:57:32] [Render thread/INFO] Spell FX budget 94%
+[12:57:32] [Render thread/INFO] Spell FX budget 100%
+[12:57:32] [Render thread/INFO] Spell FX gpu 4.3 ms at 97% budget
+[12:57:33] [Render thread/INFO] Spell FX budget 50%
+[12:57:33] [Render thread/INFO] Spell FX gpu 7.0 ms at 66% budget
+[12:57:33] [Render thread/INFO] Spell FX budget 69%
+[12:57:33] [Render thread/INFO] Spell FX budget 81%
+[12:57:33] [Render thread/INFO] Spell FX budget 88%
+[12:57:33] [Render thread/INFO] Spell FX budget 94%
+[12:57:34] [Render thread/INFO] Spell FX budget 100%
+[12:57:34] [Render thread/INFO] Spell FX gpu 9.6 ms at 97% budget
+[12:57:35] [Render thread/INFO] Spell FX gpu 8.2 ms at 100% budget
+[12:57:35] [Render thread/INFO] Spell FX budget 50%
+[12:57:36] [Render thread/INFO] Spell FX budget 69%
+[12:57:36] [Render thread/INFO] Spell FX budget 25%
+[12:57:36] [Render thread/INFO] Spell FX budget 31%
+[12:57:36] [Render thread/INFO] Spell FX gpu 4.7 ms at 53% budget
+[12:57:36] [Render thread/INFO] Spell FX budget 56%
+[12:57:36] [Render thread/INFO] Spell FX budget 69%
+[12:57:37] [Render thread/INFO] Spell FX budget 81%
+[12:57:37] [Render thread/INFO] Spell FX budget 88%
+[12:57:37] [Render thread/INFO] Spell FX budget 94%
+[12:57:37] [Render thread/INFO] Spell FX gpu 6.8 ms at 96% budget
+[12:57:37] [Render thread/INFO] Spell FX budget 100%
+[12:57:38] [Render thread/INFO] Spell FX gpu 6.1 ms at 100% budget
+[12:57:39] [Render thread/INFO] Spell FX gpu 5.8 ms at 100% budget
+[12:57:40] [Render thread/INFO] Spell FX gpu 8.4 ms at 100% budget
+[12:57:41] [Render thread/INFO] Spell FX budget 88%
+[12:57:42] [Render thread/INFO] Spell FX gpu 12.1 ms at 90% budget
+[12:57:42] [Render thread/INFO] Spell FX budget 94%
+[12:57:42] [Render thread/INFO] Spell FX budget 88%
+[12:57:42] [Render thread/INFO] Spell FX budget 25%
+[12:57:43] [Render thread/INFO] Spell FX budget 31%
+[12:57:43] [Render thread/INFO] Spell FX budget 38%
+[12:57:44] [Render thread/INFO] Spell FX budget 25%
+[12:57:44] [Render thread/INFO] Spell FX gpu 7.9 ms at 33% budget
+[12:57:44] [Render thread/INFO] Spell FX budget 38%
+[12:57:44] [Render thread/INFO] Spell FX budget 31%
+[12:57:44] [Render thread/INFO] Spell FX budget 44%
+[12:57:45] [Render thread/INFO] Spell FX budget 50%
+[12:57:45] [Render thread/INFO] Spell FX gpu 12.4 ms at 49% budget
+[12:57:45] [Render thread/INFO] Spell FX budget 44%
+[12:57:46] [Render thread/INFO] Spell FX budget 38%
+[12:57:46] [Render thread/INFO] Spell FX budget 50%
+[12:57:46] [Render thread/INFO] Spell FX budget 56%
+[12:57:46] [Render thread/INFO] Spell FX budget 63%
+[12:57:46] [Render thread/INFO] Spell FX gpu 13.0 ms at 62% budget
+[12:57:47] [Render thread/INFO] Spell FX budget 56%
+[12:57:47] [Render thread/INFO] Spell FX budget 69%
+[12:57:47] [Render thread/INFO] Spell FX budget 31%
+[12:57:48] [Render thread/INFO] Spell FX gpu 48.5 ms at 25% budget
+[12:57:48] [Render thread/INFO] Spell FX budget 25%
+[12:57:48] [Render thread/INFO] Spell FX budget 31%
+[12:57:49] [Render thread/INFO] Spell FX budget 38%
+[12:57:49] [Render thread/INFO] Spell FX budget 25%
+[12:57:49] [Render thread/INFO] Spell FX budget 38%
+[12:57:49] [Render thread/INFO] Spell FX budget 44%
+[12:57:49] [Render thread/INFO] Spell FX gpu 12.8 ms at 47% budget
+[12:57:49] [Render thread/INFO] Spell FX budget 50%
+[12:57:50] [Render thread/INFO] Spell FX budget 63%
+[12:57:50] [Render thread/INFO] Spell FX budget 69%
+[12:57:50] [Render thread/INFO] Spell FX budget 38%
+[12:57:51] [Render thread/INFO] Spell FX budget 44%
+[12:57:51] [Render thread/INFO] Spell FX gpu 8.2 ms at 56% budget
+[12:57:51] [Render thread/INFO] Spell FX budget 56%
+[12:57:51] [Render thread/INFO] Spell FX budget 69%
+[12:57:51] [Render thread/INFO] Spell FX budget 81%
+[12:57:51] [Render thread/INFO] Spell FX budget 88%
+[12:57:51] [Render thread/INFO] Spell FX budget 81%
+[12:57:52] [Render thread/INFO] Spell FX budget 88%
+[12:57:52] [Render thread/INFO] Spell FX gpu 15.6 ms at 87% budget
+[12:57:52] [Render thread/INFO] Spell FX budget 69%
+[12:57:52] [Render thread/INFO] Spell FX budget 81%
+[12:57:52] [Render thread/INFO] Spell FX budget 88%
+[12:57:53] [Render thread/INFO] Spell FX budget 94%
+[12:57:53] [Render thread/INFO] Spell FX gpu 13.7 ms at 96% budget
+[12:57:53] [Render thread/INFO] Spell FX budget 100%
+[12:57:54] [Render thread/INFO] Spell FX gpu 3.8 ms at 100% budget
+[12:57:55] [Render thread/INFO] Spell FX gpu 8.5 ms at 100% budget
+[12:57:55] [Render thread/INFO] Spell FX gpu 9.0 ms at 100% budget
+[12:57:56] [Render thread/INFO] Spell FX gpu 9.1 ms at 100% budget
+[12:57:57] [Render thread/INFO] Spell FX gpu 8.1 ms at 100% budget
+[12:57:58] [Render thread/INFO] Spell FX gpu 11.7 ms at 100% budget
+[12:57:59] [Render thread/INFO] Spell FX gpu 6.4 ms at 100% budget
+[12:58:00] [Render thread/INFO] Spell FX gpu 7.3 ms at 100% budget
+[12:58:12] [Render thread/INFO] Spell FX gpu 5.7 ms at 100% budget
+[12:58:13] [Render thread/INFO] Spell FX gpu 6.7 ms at 100% budget
+[12:58:14] [Render thread/INFO] Spell FX gpu 10.3 ms at 100% budget
+[12:58:15] [Render thread/INFO] Spell FX gpu 10.1 ms at 100% budget
+[12:58:16] [Render thread/INFO] Spell FX gpu 8.0 ms at 100% budget
+[12:58:17] [Render thread/INFO] Spell FX budget 94%
+[12:58:17] [Render thread/INFO] Spell FX budget 100%
+[12:58:17] [Render thread/INFO] Spell FX budget 94%
+[12:58:17] [Render thread/INFO] Spell FX budget 81%
+[12:58:17] [Render thread/INFO] Spell FX gpu 12.8 ms at 87% budget
+[12:58:17] [Render thread/INFO] Spell FX budget 88%
+[12:58:18] [Render thread/INFO] Spell FX budget 94%
+[12:58:18] [Render thread/INFO] Spell FX budget 100%
+[12:58:19] [Render thread/INFO] Spell FX gpu 18.6 ms at 81% budget
+[12:58:19] [Render thread/INFO] Spell FX budget 81%
+[12:58:19] [Render thread/INFO] Spell FX budget 63%
+[12:58:19] [Render thread/INFO] Spell FX budget 56%
+[12:58:19] [Render thread/INFO] Spell FX budget 63%
+[12:58:20] [Render thread/INFO] Spell FX budget 56%
+[12:58:20] [Render thread/INFO] Spell FX budget 50%
+[12:58:20] [Render thread/INFO] Spell FX gpu 16.4 ms at 46% budget
+[12:58:20] [Render thread/INFO] Spell FX budget 44%
+[12:58:20] [Render thread/INFO] Spell FX budget 50%
+[12:58:21] [Render thread/INFO] Spell FX budget 38%
+[12:58:21] [Render thread/INFO] Spell FX budget 44%
+[12:58:21] [Render thread/INFO] Spell FX gpu 19.1 ms at 32% budget
+[12:58:21] [Render thread/INFO] Spell FX budget 38%
+[12:58:22] [Render thread/INFO] Spell FX budget 31%
+[12:58:22] [Render thread/INFO] Spell FX budget 38%
+[12:58:22] [Render thread/INFO] Spell FX budget 25%
+[12:58:22] [Render thread/INFO] Spell FX budget 31%
+[12:58:23] [Render thread/INFO] Spell FX gpu 15.1 ms at 29% budget
+[12:58:23] [Render thread/INFO] Spell FX budget 38%
+[12:58:23] [Render thread/INFO] Spell FX budget 31%
+[12:58:24] [Render thread/INFO] Spell FX gpu 15.5 ms at 26% budget
+[12:58:24] [Render thread/INFO] Spell FX budget 25%
+[12:58:25] [Render thread/INFO] Spell FX budget 31%
+[12:58:25] [Render thread/INFO] Spell FX budget 25%
+[12:58:25] [Render thread/INFO] Spell FX gpu 14.9 ms at 26% budget
+[12:58:25] [Render thread/INFO] Spell FX budget 31%
+[12:58:25] [Render thread/INFO] Spell FX budget 25%
+[12:58:26] [Render thread/INFO] Spell FX budget 31%
+[12:58:26] [Render thread/INFO] Spell FX budget 25%
+[12:58:26] [Render thread/INFO] Spell FX budget 31%
+[12:58:26] [Render thread/INFO] Spell FX gpu 15.2 ms at 27% budget
+[12:58:27] [Render thread/INFO] Spell FX budget 25%
+[12:58:27] [Render thread/INFO] Spell FX budget 31%
+[12:58:28] [Render thread/INFO] Spell FX budget 25%
+[12:58:28] [Render thread/INFO] Spell FX gpu 15.6 ms at 25% budget
+[12:58:28] [Render thread/INFO] Spell FX budget 31%
+[12:58:28] [Render thread/INFO] Spell FX budget 25%
+[12:58:29] [Render thread/INFO] Spell FX budget 31%
+[12:58:29] [Render thread/INFO] Spell FX gpu 13.4 ms at 32% budget
+[12:58:29] [Render thread/INFO] Spell FX budget 38%
+[12:58:30] [Render thread/INFO] Spell FX budget 25%
+[12:58:30] [Render thread/INFO] Spell FX budget 31%
+[12:58:30] [Render thread/INFO] Spell FX budget 38%
+[12:58:31] [Render thread/INFO] Spell FX gpu 48.9 ms at 25% budget
+[12:58:31] [Render thread/INFO] Spell FX budget 25%
+[12:58:31] [Render thread/INFO] Spell FX budget 38%
+[12:58:31] [Render thread/INFO] Spell FX budget 25%
+[12:58:31] [Render thread/INFO] Spell FX budget 31%
+[12:58:32] [Render thread/INFO] Spell FX budget 38%
+[12:58:32] [Render thread/INFO] Spell FX gpu 9.4 ms at 44% budget
+[12:58:32] [Render thread/INFO] Spell FX budget 44%
+[12:58:32] [Render thread/INFO] Spell FX budget 50%
+[12:58:32] [Render thread/INFO] Spell FX budget 56%
+[12:58:33] [Render thread/INFO] Spell FX budget 25%
+[12:58:33] [Render thread/INFO] Spell FX gpu 7.8 ms at 34% budget
+[12:58:33] [Render thread/INFO] Spell FX budget 38%
+[12:58:34] [Render thread/INFO] Spell FX budget 44%
+[12:58:34] [Render thread/INFO] Spell FX budget 50%
+[12:58:34] [Render thread/INFO] Spell FX budget 44%
+[12:58:34] [Render thread/INFO] Spell FX budget 50%
+[12:58:34] [Render thread/INFO] Spell FX budget 69%
+[12:58:35] [Render thread/INFO] Spell FX gpu 20.7 ms at 51% budget
+[12:58:35] [Render thread/INFO] Spell FX budget 56%
+[12:58:35] [Render thread/INFO] Spell FX budget 75%
+[12:58:35] [Render thread/INFO] Spell FX budget 81%
+[12:58:35] [Render thread/INFO] Spell FX budget 88%
+[12:58:36] [Render thread/INFO] Spell FX budget 94%
+[12:58:36] [Render thread/INFO] Spell FX gpu 12.9 ms at 94% budget
+[12:58:36] [Render thread/INFO] Spell FX budget 100%
+[12:58:36] [Render thread/INFO] Spell FX budget 94%
+[12:58:36] [Render thread/INFO] Spell FX budget 100%
+[12:58:38] [Render thread/INFO] Spell FX gpu 5.9 ms at 99% budget
+[12:58:39] [Render thread/INFO] Spell FX gpu 4.4 ms at 100% budget
+[12:58:40] [Render thread/INFO] Spell FX gpu 3.5 ms at 100% budget
+[12:58:41] [Render thread/INFO] Spell FX gpu 4.4 ms at 100% budget

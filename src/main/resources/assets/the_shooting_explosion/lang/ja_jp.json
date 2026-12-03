@@ -1,0 +1,5 @@
+{
+  "key.shooting_star_demo.stellar_remote.explosion": "The Shooting Star: SS-07 エクスプロージョン",
+  "skill.shooting_star_demo.stellar_remote.explosion.desc": "標的の上空に紅蓮と黄金の魔法陣を展開し、巨大な火柱と衝撃波を伴う爆裂魔法を放つ。広大なクレーターを穿ち、範囲内のすべてを吹き飛ばす。",
+  "gui.shooting_star_demo.tune.explosion": "爆発半径 %1$s ブロック"
+}

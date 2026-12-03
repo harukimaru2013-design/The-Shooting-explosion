@@ -1,0 +1,25 @@
+[12:56:36] [modloading-worker-0/INFO] The Stellar Remote answers to its wielder.
+[12:56:36] [modloading-worker-0/INFO] The Shooting Star demo is armed with 6 skills. Demo made by tiktok.com/@rimuru.dev - All rights reserved - discord.gg/rimurudev
+[12:56:50] [Render thread/INFO] Compiled spell shader shooting_star_demo:composite in 29 ms
+[12:56:50] [Render thread/INFO] Compiled spell shader rimulib:bloom_down in 10 ms
+[12:56:50] [Render thread/INFO] Compiled spell shader rimulib:bloom_up in 7 ms
+[12:56:51] [Render thread/INFO] Compiled spell shader shooting_star_demo:grav_gold in 29 ms
+[12:56:51] [Render thread/INFO] Compiled spell shader shooting_star_demo:grav_space in 39 ms
+[12:56:51] [Render thread/INFO] Compiled spell shader shooting_star_demo:grav_world in 10 ms
+[12:56:51] [Render thread/INFO] Compiled spell shader shooting_star_demo:gungnir_mech in 33 ms
+[12:56:51] [Render thread/INFO] Compiled spell shader shooting_star_demo:gungnir_space in 32 ms
+[12:56:52] [Render thread/INFO] Compiled spell shader shooting_star_demo:gungnir_world in 31 ms
+[12:56:52] [Render thread/INFO] Compiled spell shader shooting_star_demo:meridian_lens in 13 ms
+[12:56:52] [Render thread/INFO] Compiled spell shader shooting_star_demo:meridian_live in 27 ms
+[12:56:53] [Render thread/INFO] Compiled spell shader shooting_star_demo:meridian_space in 122 ms
+[12:56:53] [Render thread/INFO] Compiled spell shader shooting_star_demo:shield in 9 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:star_beam in 21 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:star_gun in 40 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:star_rays in 11 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:star_space in 25 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:stars_space in 28 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:stars_world in 19 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:tess_sky in 46 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:tess_space in 67 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:tess_world in 18 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_demo:void_sky in 7 ms

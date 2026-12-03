@@ -1,0 +1,5 @@
+{
+  "key.shooting_star_demo.stellar_remote.explosion": "The Shooting Star: SS-07 Explosion",
+  "skill.shooting_star_demo.stellar_remote.explosion.desc": "Channels crimson and gold magic circles above the target before unleashing a colossal explosion that carves a molten crater and obliterates everything in range.",
+  "gui.shooting_star_demo.tune.explosion": "blast radius %1$s blocks"
+}

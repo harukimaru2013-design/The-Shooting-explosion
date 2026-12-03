@@ -1,0 +1,96 @@
+[12:56:36] [modloading-worker-0/INFO] Rimulib 1.3.1 on neoforge
+[12:56:36] [modloading-worker-0/INFO] shooting_star_demo joined Rimulib 1.3.1
+[12:56:36] [Rimulib logs/INFO] Logs page at http://localhost:8786/
+[12:56:36] [modloading-worker-0/INFO] the_shooting_explosion joined Rimulib 1.3.1
+[12:56:49] [Render thread/INFO] GPU check passed: AMD Radeon(TM) Graphics (ATI Technologies Inc., 4.6.0 Core Profile Context 26.11.2.261112)
+[12:56:50] [Render thread/INFO] Compiled spell shader rimulib:warmup_hole in 34 ms
+[12:56:50] [Render thread/INFO] Compiled spell shader rimulib:depth_copy in 10 ms
+[12:56:50] [Render thread/INFO] Spell FX diagnostic: 1920x1112 fx 1920x1112 depthFormat=0x1902 mainDepth=1.0 snapshotDepth=1.0 snapshotColor=[0.9372549, 0.19607843, 0.23921569] glError=0x0
+[12:56:50] [Render thread/INFO] First draw of spell shader warmup_hole: 196 ms
+[12:56:50] [Render thread/INFO] Compiled spell shader rimulib:composite in 10 ms
+[12:56:52] [Render thread/INFO] Spell FX budget 13%
+[12:56:54] [Render thread/INFO] Spell FX budget 6%
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:composite in 9 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:bloom_down in 7 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader rimulib:bloom_up in 0 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:dim_light in 16 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:dim_scene in 16 ms
+[12:56:54] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:gravitia_space_world in 18 ms
+[12:56:55] [Render thread/INFO] Warmed 33 spell shaders in 5114 ms (2949 ms compiling)
+[12:56:55] [Render thread/INFO] Spell FX gpu 9.5 ms at 6% budget
+[12:56:55] [Render thread/INFO] Spell FX budget 13%
+[12:56:56] [Render thread/INFO] Spell FX budget 6%
+[12:56:56] [Render thread/INFO] Spell FX budget 13%
+[12:56:56] [Render thread/INFO] Spell FX budget 6%
+[12:56:56] [Render thread/INFO] Spell FX budget 13%
+[12:56:56] [Render thread/INFO] Spell FX budget 6%
+[12:56:56] [Render thread/INFO] Spell FX gpu 9.1 ms at 6% budget
+[12:56:56] [Render thread/INFO] Spell FX budget 13%
+[12:56:57] [Render thread/INFO] Spell FX budget 6%
+[12:56:57] [Render thread/INFO] Spell FX budget 13%
+[12:56:57] [Render thread/INFO] Spell FX budget 6%
+[12:56:57] [Render thread/INFO] Spell FX budget 13%
+[12:57:06] [Server thread/INFO] shooting_star_demo:gravitia_stage is now CUSTOM (shooting_star_demo:gravitia_space) between -64 and 319 with nothing spawning
+[12:57:09] [Carving helper/INFO] Warm up cut 0 whole sections and 0 rim blocks out of 9 chunks in 5 ms
+[12:57:09] [Carving helper/INFO] [carve-timer] Warm up: load 0 ms, floor 0 ms, write 1 ms, surface 0 ms, relight 3 ms, worst tick 5 ms
+[12:57:09] [Carving helper/INFO] Cuts warmed up in 537 ms
+[12:57:22] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9145 rim blocks out of 30 chunks in 53 ms
+[12:57:22] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 4 ms, write 3 ms, surface 6 ms, relight 3 ms, worst tick 27 ms
+[12:57:22] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 29 chunks swapped in, 0 cut on the spot; server thread copies 23 ms, swaps 0 ms; builders floor 0 ms, write 15 ms, surface 0 ms (wall)
+[12:57:33] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 8599 rim blocks out of 30 chunks in 52 ms
+[12:57:33] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 2 ms, surface 3 ms, relight 0 ms, worst tick 6 ms
+[12:57:33] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 27 chunks swapped in, 0 cut on the spot; server thread copies 5 ms, swaps 0 ms; builders floor 0 ms, write 8 ms, surface 0 ms (wall)
+[12:57:42] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9143 rim blocks out of 31 chunks in 51 ms
+[12:57:42] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 3 ms, surface 3 ms, relight 0 ms, worst tick 8 ms
+[12:57:42] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 7 ms, swaps 0 ms; builders floor 0 ms, write 6 ms, surface 0 ms (wall)
+[12:57:43] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 7163 rim blocks out of 30 chunks in 48 ms
+[12:57:43] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 3 ms, surface 2 ms, relight 0 ms, worst tick 5 ms
+[12:57:43] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 28 chunks swapped in, 0 cut on the spot; server thread copies 5 ms, swaps 0 ms; builders floor 0 ms, write 3 ms, surface 0 ms (wall)
+[12:57:44] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 5913 rim blocks out of 30 chunks in 50 ms
+[12:57:44] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 2 ms, relight 0 ms, worst tick 5 ms
+[12:57:44] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 29 chunks swapped in, 0 cut on the spot; server thread copies 5 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:57:46] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 3584 rim blocks out of 30 chunks in 50 ms
+[12:57:46] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 3 ms
+[12:57:46] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:57:47] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 5981 rim blocks out of 30 chunks in 56 ms
+[12:57:47] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 1 ms, surface 0 ms, relight 1 ms, worst tick 4 ms
+[12:57:47] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 3 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:57:54] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 7075 rim blocks out of 31 chunks in 53 ms
+[12:57:54] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 2 ms
+[12:57:54] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:16] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 8460 rim blocks out of 29 chunks in 51 ms
+[12:58:16] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 3 ms
+[12:58:16] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 26 chunks swapped in, 0 cut on the spot; server thread copies 3 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:18] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 196 rim blocks out of 27 chunks in 42 ms
+[12:58:18] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 1 ms, relight 0 ms, worst tick 5 ms
+[12:58:18] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 26 chunks swapped in, 0 cut on the spot; server thread copies 4 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[12:58:20] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 1108 rim blocks out of 31 chunks in 50 ms
+[12:58:20] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 1 ms, relight 0 ms, worst tick 7 ms
+[12:58:20] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 7 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[12:58:21] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 65 rim blocks out of 29 chunks in 48 ms
+[12:58:21] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 1 ms, relight 1 ms, worst tick 5 ms
+[12:58:21] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 27 chunks swapped in, 0 cut on the spot; server thread copies 4 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:22] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 755 rim blocks out of 31 chunks in 50 ms
+[12:58:22] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 2 ms
+[12:58:22] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:23] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 252 rim blocks out of 31 chunks in 51 ms
+[12:58:23] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 4 ms
+[12:58:23] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 3 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[12:58:25] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 0 rim blocks out of 31 chunks in 51 ms
+[12:58:25] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 2 ms
+[12:58:25] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:26] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 0 rim blocks out of 31 chunks in 53 ms
+[12:58:26] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 2 ms
+[12:58:26] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 1 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:27] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 0 rim blocks out of 31 chunks in 57 ms
+[12:58:27] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 2 ms
+[12:58:27] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:28] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 0 rim blocks out of 31 chunks in 53 ms
+[12:58:28] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 2 ms
+[12:58:28] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 1 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:29] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 0 rim blocks out of 31 chunks in 47 ms
+[12:58:29] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 3 ms
+[12:58:29] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[12:58:30] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 0 rim blocks out of 31 chunks in 54 ms
+[12:58:30] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 2 ms
+[12:58:30] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)

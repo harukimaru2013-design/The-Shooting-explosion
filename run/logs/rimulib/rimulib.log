@@ -1,0 +1,315 @@
+[15:32:03] [modloading-worker-0/INFO] Rimulib 1.3.1 on neoforge
+[15:32:04] [Rimulib logs/INFO] Logs page at http://localhost:8786/
+[15:32:04] [modloading-worker-0/INFO] shooting_star_demo joined Rimulib 1.3.1
+[15:32:04] [modloading-worker-0/INFO] the_shooting_explosion joined Rimulib 1.3.1
+[15:32:15] [Render thread/INFO] GPU check passed: AMD Radeon(TM) Graphics (ATI Technologies Inc., 4.6.0 Core Profile Context 26.11.2.261112)
+[15:32:16] [Render thread/INFO] Compiled spell shader rimulib:warmup_hole in 28 ms
+[15:32:16] [Render thread/INFO] Compiled spell shader rimulib:depth_copy in 10 ms
+[15:32:16] [Render thread/INFO] Spell FX diagnostic: 854x480 fx 854x480 depthFormat=0x1902 mainDepth=1.0 snapshotDepth=1.0 snapshotColor=[0.9372549, 0.19607843, 0.23921569] glError=0x0
+[15:32:17] [Render thread/INFO] First draw of spell shader warmup_hole: 31 ms
+[15:32:17] [Render thread/INFO] Compiled spell shader rimulib:composite in 9 ms
+[15:32:17] [Render thread/INFO] Spell FX budget 38%
+[15:32:19] [Render thread/INFO] Spell FX budget 19%
+[15:32:20] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:composite in 10 ms
+[15:32:20] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:bloom_down in 7 ms
+[15:32:20] [Render thread/INFO] Spell FX budget 13%
+[15:32:20] [Render thread/INFO] Compiled spell shader rimulib:bloom_up in 0 ms
+[15:32:20] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:dim_light in 13 ms
+[15:32:20] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:dim_scene in 18 ms
+[15:32:20] [Render thread/INFO] Compiled spell shader shooting_star_gravitia_space:gravitia_space_world in 26 ms
+[15:32:21] [Render thread/INFO] Warmed 33 spell shaders in 4559 ms (3217 ms compiling)
+[15:32:21] [Render thread/INFO] Spell FX budget 6%
+[15:32:21] [Render thread/INFO] Spell FX gpu 9.8 ms at 6% budget
+[15:32:21] [Render thread/INFO] Spell FX budget 13%
+[15:32:22] [Render thread/INFO] Spell FX budget 6%
+[15:32:22] [Render thread/INFO] Spell FX budget 13%
+[15:32:22] [Render thread/INFO] Spell FX budget 6%
+[15:32:22] [Render thread/INFO] Spell FX budget 13%
+[15:32:22] [Render thread/INFO] Spell FX budget 6%
+[15:32:22] [Render thread/INFO] Spell FX gpu 9.4 ms at 6% budget
+[15:32:22] [Render thread/INFO] Spell FX budget 13%
+[15:32:23] [Render thread/INFO] Spell FX budget 6%
+[15:32:23] [Render thread/INFO] Spell FX budget 13%
+[15:32:23] [Render thread/INFO] Spell FX budget 6%
+[15:32:23] [Render thread/INFO] Spell FX budget 13%
+[15:32:23] [Render thread/INFO] Spell FX budget 6%
+[15:32:23] [Render thread/INFO] Spell FX gpu 9.0 ms at 6% budget
+[15:32:23] [Render thread/INFO] Spell FX budget 13%
+[15:32:23] [Render thread/INFO] Spell FX budget 6%
+[15:32:24] [Render thread/INFO] Spell FX budget 13%
+[15:32:24] [Render thread/INFO] Spell FX budget 6%
+[15:32:24] [Render thread/INFO] Spell FX budget 13%
+[15:32:24] [Render thread/INFO] Spell FX budget 6%
+[15:32:24] [Render thread/INFO] Spell FX gpu 9.2 ms at 6% budget
+[15:32:24] [Render thread/INFO] Spell FX budget 13%
+[15:32:24] [Render thread/INFO] Spell FX budget 6%
+[15:32:24] [Render thread/INFO] Spell FX budget 13%
+[15:32:25] [Render thread/INFO] Spell FX budget 6%
+[15:32:25] [Render thread/INFO] Spell FX budget 13%
+[15:32:25] [Render thread/INFO] Spell FX budget 6%
+[15:32:25] [Render thread/INFO] Spell FX gpu 10.4 ms at 6% budget
+[15:32:25] [Render thread/INFO] Spell FX budget 13%
+[15:32:25] [Render thread/INFO] Spell FX budget 6%
+[15:32:25] [Render thread/INFO] Spell FX budget 13%
+[15:32:26] [Render thread/INFO] Spell FX budget 6%
+[15:32:26] [Render thread/INFO] Spell FX budget 13%
+[15:32:26] [Render thread/INFO] Spell FX gpu 16.1 ms at 6% budget
+[15:32:26] [Render thread/INFO] Spell FX budget 6%
+[15:32:26] [Render thread/INFO] Spell FX budget 13%
+[15:32:26] [Render thread/INFO] Spell FX budget 6%
+[15:32:26] [Render thread/INFO] Spell FX budget 13%
+[15:32:27] [Render thread/INFO] Spell FX budget 6%
+[15:32:27] [Render thread/INFO] Spell FX budget 13%
+[15:32:27] [Render thread/INFO] Spell FX gpu 15.5 ms at 6% budget
+[15:32:27] [Render thread/INFO] Spell FX budget 6%
+[15:32:27] [Render thread/INFO] Spell FX budget 13%
+[15:32:27] [Render thread/INFO] Spell FX budget 6%
+[15:32:27] [Render thread/INFO] Spell FX budget 13%
+[15:32:27] [Render thread/INFO] Spell FX budget 6%
+[15:32:28] [Render thread/INFO] Spell FX gpu 9.2 ms at 6% budget
+[15:32:28] [Render thread/INFO] Spell FX budget 13%
+[15:32:28] [Render thread/INFO] Spell FX budget 6%
+[15:32:28] [Render thread/INFO] Spell FX budget 13%
+[15:32:28] [Render thread/INFO] Spell FX budget 6%
+[15:32:28] [Render thread/INFO] Spell FX budget 13%
+[15:32:28] [Render thread/INFO] Spell FX budget 6%
+[15:32:29] [Render thread/INFO] Spell FX gpu 10.5 ms at 6% budget
+[15:32:29] [Render thread/INFO] Spell FX budget 13%
+[15:32:29] [Render thread/INFO] Spell FX budget 6%
+[15:32:29] [Render thread/INFO] Spell FX budget 13%
+[15:32:30] [Render thread/INFO] Spell FX gpu 16.3 ms at 6% budget
+[15:32:30] [Render thread/INFO] Spell FX budget 6%
+[15:32:30] [Render thread/INFO] Spell FX budget 13%
+[15:32:30] [Render thread/INFO] Spell FX budget 6%
+[15:32:30] [Render thread/INFO] Spell FX budget 13%
+[15:32:30] [Render thread/INFO] Spell FX budget 6%
+[15:32:30] [Render thread/INFO] Spell FX gpu 9.8 ms at 6% budget
+[15:32:30] [Render thread/INFO] Spell FX budget 13%
+[15:32:31] [Render thread/INFO] Spell FX budget 6%
+[15:32:31] [Render thread/INFO] Spell FX budget 13%
+[15:32:31] [Render thread/INFO] Spell FX budget 6%
+[15:32:31] [Render thread/INFO] Spell FX gpu 10.5 ms at 6% budget
+[15:32:32] [Render thread/INFO] Spell FX budget 13%
+[15:32:32] [Render thread/INFO] Spell FX budget 6%
+[15:32:32] [Render thread/INFO] Spell FX budget 13%
+[15:32:32] [Render thread/INFO] Spell FX gpu 18.3 ms at 6% budget
+[15:32:32] [Render thread/INFO] Spell FX budget 6%
+[15:32:32] [Render thread/INFO] Spell FX budget 13%
+[15:32:32] [Render thread/INFO] Spell FX budget 6%
+[15:32:33] [Render thread/INFO] Spell FX budget 13%
+[15:32:33] [Render thread/INFO] Spell FX budget 6%
+[15:32:33] [Render thread/INFO] Spell FX gpu 10.9 ms at 6% budget
+[15:32:33] [Render thread/INFO] Spell FX budget 13%
+[15:32:33] [Render thread/INFO] Spell FX budget 6%
+[15:32:34] [Render thread/INFO] Spell FX budget 13%
+[15:32:34] [Render thread/INFO] Spell FX budget 6%
+[15:32:34] [Render thread/INFO] Spell FX gpu 8.5 ms at 7% budget
+[15:32:34] [Render thread/INFO] Spell FX budget 13%
+[15:32:34] [Render thread/INFO] Spell FX budget 6%
+[15:32:34] [Render thread/INFO] Spell FX budget 13%
+[15:32:34] [Render thread/INFO] Spell FX budget 6%
+[15:32:34] [Render thread/INFO] Spell FX budget 13%
+[15:32:35] [Render thread/INFO] Spell FX budget 6%
+[15:32:35] [Render thread/INFO] Spell FX gpu 9.6 ms at 6% budget
+[15:32:35] [Render thread/INFO] Spell FX budget 13%
+[15:32:35] [Render thread/INFO] Spell FX budget 6%
+[15:32:35] [Render thread/INFO] Spell FX budget 13%
+[15:32:35] [Render thread/INFO] Spell FX budget 6%
+[15:32:35] [Render thread/INFO] Spell FX budget 13%
+[15:32:35] [Render thread/INFO] Spell FX budget 6%
+[15:32:36] [Render thread/INFO] Spell FX gpu 9.7 ms at 6% budget
+[15:32:36] [Render thread/INFO] Spell FX budget 13%
+[15:32:36] [Render thread/INFO] Spell FX budget 6%
+[15:32:36] [Render thread/INFO] Spell FX budget 13%
+[15:32:36] [Render thread/INFO] Spell FX budget 6%
+[15:32:36] [Render thread/INFO] Spell FX budget 13%
+[15:32:36] [Render thread/INFO] Spell FX budget 6%
+[15:32:37] [Render thread/INFO] Spell FX gpu 9.2 ms at 6% budget
+[15:32:37] [Render thread/INFO] Spell FX budget 13%
+[15:32:37] [Render thread/INFO] Spell FX budget 6%
+[15:32:37] [Render thread/INFO] Spell FX budget 13%
+[15:32:37] [Render thread/INFO] Spell FX budget 6%
+[15:32:37] [Render thread/INFO] Spell FX budget 13%
+[15:32:37] [Render thread/INFO] Spell FX budget 6%
+[15:32:37] [Render thread/INFO] Spell FX gpu 9.6 ms at 6% budget
+[15:32:37] [Render thread/INFO] Spell FX budget 13%
+[15:32:38] [Render thread/INFO] Spell FX budget 6%
+[15:32:38] [Render thread/INFO] Spell FX budget 13%
+[15:32:38] [Render thread/INFO] Spell FX budget 6%
+[15:32:38] [Render thread/INFO] Spell FX budget 13%
+[15:32:38] [Render thread/INFO] Spell FX budget 6%
+[15:32:38] [Render thread/INFO] Spell FX gpu 9.3 ms at 6% budget
+[15:32:38] [Render thread/INFO] Spell FX budget 13%
+[15:32:38] [Render thread/INFO] Spell FX budget 6%
+[15:32:39] [Render thread/INFO] Spell FX budget 13%
+[15:32:39] [Render thread/INFO] Spell FX budget 6%
+[15:32:39] [Render thread/INFO] Spell FX budget 13%
+[15:32:39] [Render thread/INFO] Spell FX budget 6%
+[15:32:39] [Render thread/INFO] Spell FX gpu 9.1 ms at 6% budget
+[15:32:39] [Render thread/INFO] Spell FX budget 13%
+[15:32:39] [Render thread/INFO] Spell FX budget 6%
+[15:32:39] [Render thread/INFO] Spell FX budget 13%
+[15:32:40] [Render thread/INFO] Spell FX budget 6%
+[15:32:40] [Render thread/INFO] Spell FX budget 13%
+[15:32:40] [Render thread/INFO] Spell FX budget 6%
+[15:32:40] [Render thread/INFO] Spell FX gpu 9.6 ms at 6% budget
+[15:32:40] [Render thread/INFO] Spell FX budget 13%
+[15:32:40] [Render thread/INFO] Spell FX budget 6%
+[15:32:40] [Render thread/INFO] Spell FX budget 13%
+[15:32:40] [Render thread/INFO] Spell FX budget 6%
+[15:32:41] [Render thread/INFO] Spell FX budget 13%
+[15:32:41] [Render thread/INFO] Spell FX budget 6%
+[15:32:41] [Render thread/INFO] Spell FX gpu 9.7 ms at 6% budget
+[15:32:41] [Render thread/INFO] Spell FX budget 13%
+[15:32:41] [Render thread/INFO] Spell FX budget 6%
+[15:32:41] [Render thread/INFO] Spell FX budget 13%
+[15:32:41] [Render thread/INFO] Spell FX budget 6%
+[15:32:42] [Render thread/INFO] Spell FX budget 13%
+[15:32:42] [Render thread/INFO] Spell FX gpu 15.7 ms at 6% budget
+[15:32:42] [Render thread/INFO] Spell FX budget 6%
+[15:32:42] [Render thread/INFO] Spell FX budget 13%
+[15:32:42] [Render thread/INFO] Spell FX budget 6%
+[15:32:42] [Render thread/INFO] Spell FX budget 13%
+[15:32:42] [Render thread/INFO] Spell FX budget 6%
+[15:32:43] [Render thread/INFO] Spell FX budget 13%
+[15:32:43] [Render thread/INFO] Spell FX gpu 16.0 ms at 6% budget
+[15:32:43] [Render thread/INFO] Spell FX budget 6%
+[15:32:43] [Render thread/INFO] Spell FX budget 13%
+[15:32:43] [Render thread/INFO] Spell FX budget 6%
+[15:32:43] [Render thread/INFO] Spell FX budget 13%
+[15:32:43] [Render thread/INFO] Spell FX budget 6%
+[15:32:44] [Render thread/INFO] Spell FX gpu 9.0 ms at 6% budget
+[15:32:44] [Render thread/INFO] Spell FX budget 13%
+[15:32:44] [Render thread/INFO] Spell FX budget 6%
+[15:32:44] [Render thread/INFO] Spell FX budget 13%
+[15:32:44] [Render thread/INFO] Spell FX budget 6%
+[15:32:44] [Render thread/INFO] Spell FX budget 13%
+[15:32:44] [Render thread/INFO] Spell FX gpu 17.2 ms at 6% budget
+[15:32:44] [Render thread/INFO] Spell FX budget 6%
+[15:32:45] [Render thread/INFO] Spell FX budget 13%
+[15:32:45] [Render thread/INFO] Spell FX budget 6%
+[15:32:45] [Render thread/INFO] Spell FX budget 13%
+[15:32:45] [Render thread/INFO] Spell FX budget 6%
+[15:32:45] [Render thread/INFO] Spell FX budget 13%
+[15:32:45] [Render thread/INFO] Spell FX gpu 15.8 ms at 6% budget
+[15:32:45] [Render thread/INFO] Spell FX budget 6%
+[15:32:45] [Render thread/INFO] Spell FX budget 13%
+[15:32:46] [Render thread/INFO] Spell FX budget 6%
+[15:32:46] [Render thread/INFO] Spell FX budget 13%
+[15:32:46] [Render thread/INFO] Spell FX budget 6%
+[15:32:46] [Render thread/INFO] Spell FX budget 13%
+[15:32:46] [Render thread/INFO] Spell FX gpu 15.7 ms at 6% budget
+[15:32:46] [Render thread/INFO] Spell FX budget 6%
+[15:32:46] [Render thread/INFO] Spell FX budget 13%
+[15:32:47] [Render thread/INFO] Spell FX budget 6%
+[15:32:47] [Render thread/INFO] Spell FX budget 13%
+[15:32:47] [Render thread/INFO] Spell FX budget 6%
+[15:32:47] [Render thread/INFO] Spell FX gpu 8.5 ms at 7% budget
+[15:32:47] [Render thread/INFO] Spell FX budget 13%
+[15:32:47] [Render thread/INFO] Spell FX budget 6%
+[15:32:47] [Render thread/INFO] Spell FX budget 13%
+[15:32:56] [Carving helper/INFO] Warm up cut 0 whole sections and 0 rim blocks out of 8 chunks in 16 ms
+[15:32:56] [Carving helper/INFO] [carve-timer] Warm up: load 0 ms, floor 1 ms, write 2 ms, surface 0 ms, relight 12 ms, worst tick 16 ms
+[15:32:57] [Carving helper/INFO] Cuts warmed up in 589 ms
+[15:33:09] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9166 rim blocks out of 30 chunks in 43 ms
+[15:33:09] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 1 ms, write 3 ms, surface 6 ms, relight 1 ms, worst tick 23 ms
+[15:33:09] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 21 ms, swaps 0 ms; builders floor 0 ms, write 4 ms, surface 0 ms (wall)
+[15:33:25] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9152 rim blocks out of 30 chunks in 50 ms
+[15:33:25] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 1 ms, write 3 ms, surface 5 ms, relight 1 ms, worst tick 11 ms
+[15:33:25] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 29 chunks swapped in, 0 cut on the spot; server thread copies 10 ms, swaps 0 ms; builders floor 0 ms, write 13 ms, surface 0 ms (wall)
+[15:33:41] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9150 rim blocks out of 30 chunks in 53 ms
+[15:33:41] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 4 ms, surface 3 ms, relight 1 ms, worst tick 7 ms
+[15:33:41] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 26 chunks swapped in, 0 cut on the spot; server thread copies 6 ms, swaps 0 ms; builders floor 0 ms, write 7 ms, surface 0 ms (wall)
+[15:33:55] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9166 rim blocks out of 30 chunks in 47 ms
+[15:33:55] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 3 ms, relight 0 ms, worst tick 7 ms
+[15:33:55] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 29 chunks swapped in, 0 cut on the spot; server thread copies 6 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[15:35:43] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9152 rim blocks out of 30 chunks in 44 ms
+[15:35:43] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 3 ms
+[15:35:43] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 3 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[15:35:55] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 8396 rim blocks out of 30 chunks in 50 ms
+[15:35:55] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 3 ms
+[15:35:55] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 29 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:36:10] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 6959 rim blocks out of 32 chunks in 39 ms
+[15:36:10] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 1 ms, relight 1 ms, worst tick 6 ms
+[15:36:10] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 31 chunks swapped in, 0 cut on the spot; server thread copies 5 ms, swaps 0 ms; builders floor 0 ms, write 4 ms, surface 0 ms (wall)
+[15:39:19] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9160 rim blocks out of 30 chunks in 58 ms
+[15:39:19] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 4 ms
+[15:39:19] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 29 chunks swapped in, 0 cut on the spot; server thread copies 4 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[15:39:30] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9165 rim blocks out of 32 chunks in 55 ms
+[15:39:30] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 3 ms
+[15:39:30] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 32 chunks swapped in, 0 cut on the spot; server thread copies 3 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:39:33] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 4848 rim blocks out of 31 chunks in 61 ms
+[15:39:33] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 1 ms, relight 1 ms, worst tick 6 ms
+[15:39:33] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 6 ms, swaps 0 ms; builders floor 0 ms, write 4 ms, surface 0 ms (wall)
+[15:39:34] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 10035 rim blocks out of 30 chunks in 47 ms
+[15:39:34] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 24 ms
+[15:39:34] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 23 ms, swaps 0 ms; builders floor 0 ms, write 3 ms, surface 0 ms (wall)
+[15:45:03] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 7757 rim blocks out of 30 chunks in 50 ms
+[15:45:03] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 1 ms, surface 0 ms, relight 1 ms, worst tick 6 ms
+[15:45:03] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 6 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[15:45:15] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9154 rim blocks out of 31 chunks in 33 ms
+[15:45:15] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 3 ms
+[15:45:15] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:45:16] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 4699 rim blocks out of 32 chunks in 48 ms
+[15:45:16] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 3 ms
+[15:45:16] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 3 ms, swaps 0 ms; builders floor 0 ms, write 2 ms, surface 0 ms (wall)
+[15:45:18] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 637 rim blocks out of 30 chunks in 48 ms
+[15:45:18] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 2 ms
+[15:45:18] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:45:19] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 552 rim blocks out of 30 chunks in 54 ms
+[15:45:19] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 4 ms
+[15:45:19] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 28 chunks swapped in, 0 cut on the spot; server thread copies 4 ms, swaps 0 ms; builders floor 0 ms, write 7 ms, surface 0 ms (wall)
+[15:45:20] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 475 rim blocks out of 30 chunks in 54 ms
+[15:45:20] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 3 ms
+[15:45:20] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:45:21] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 476 rim blocks out of 30 chunks in 51 ms
+[15:45:21] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 3 ms
+[15:45:21] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 29 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:45:22] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 683 rim blocks out of 30 chunks in 49 ms
+[15:45:22] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 0 ms, worst tick 2 ms
+[15:45:22] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 2 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:45:34] [Carving helper/INFO] Explosion Crater cut 0 whole sections and 9155 rim blocks out of 30 chunks in 46 ms
+[15:45:34] [Carving helper/INFO] [carve-timer] Explosion Crater: load 0 ms, floor 0 ms, write 0 ms, surface 0 ms, relight 1 ms, worst tick 1 ms
+[15:45:34] [Carving helper/INFO] [carve-timer] Explosion Crater built ahead: 30 chunks swapped in, 0 cut on the spot; server thread copies 1 ms, swaps 0 ms; builders floor 0 ms, write 1 ms, surface 0 ms (wall)
+[15:45:49] [Carving helper/INFO] Seven Stars crater cut 0 whole sections and 152759 rim blocks out of 373 chunks in 246 ms
+[15:45:49] [Carving helper/INFO] [carve-timer] Seven Stars crater: load 0 ms, floor 13 ms, write 31 ms, surface 48 ms, relight 2 ms, worst tick 35 ms
+[15:45:49] [Carving helper/INFO] [carve-timer] Seven Stars crater built ahead: 283 chunks swapped in, 9 cut on the spot; server thread copies 73 ms, swaps 0 ms; builders floor 0 ms, write 195 ms, surface 0 ms (wall)
+[15:45:50] [Carving helper/INFO] Seven Stars crater cut 0 whole sections and 103481 rim blocks out of 253 chunks in 27 ms
+[15:45:50] [Carving helper/INFO] [carve-timer] Seven Stars crater: load 0 ms, floor 5 ms, write 6 ms, surface 4 ms, relight 1 ms, worst tick 19 ms
+[15:45:50] [Carving helper/INFO] [carve-timer] Seven Stars crater built ahead: 189 chunks swapped in, 0 cut on the spot; server thread copies 13 ms, swaps 0 ms; builders floor 0 ms, write 9 ms, surface 0 ms (wall)
+[15:45:51] [Carving helper/INFO] Seven Stars crater cut 0 whole sections and 104952 rim blocks out of 236 chunks in 35 ms
+[15:45:51] [Carving helper/INFO] [carve-timer] Seven Stars crater: load 0 ms, floor 5 ms, write 10 ms, surface 5 ms, relight 2 ms, worst tick 21 ms
+[15:45:51] [Carving helper/INFO] [carve-timer] Seven Stars crater built ahead: 178 chunks swapped in, 0 cut on the spot; server thread copies 15 ms, swaps 0 ms; builders floor 0 ms, write 11 ms, surface 0 ms (wall)
+[15:45:51] [Carving helper/INFO] Seven Stars crater cut 0 whole sections and 39775 rim blocks out of 108 chunks in 18 ms
+[15:45:51] [Carving helper/INFO] [carve-timer] Seven Stars crater: load 0 ms, floor 2 ms, write 6 ms, surface 2 ms, relight 1 ms, worst tick 10 ms
+[15:45:51] [Carving helper/INFO] [carve-timer] Seven Stars crater built ahead: 78 chunks swapped in, 0 cut on the spot; server thread copies 7 ms, swaps 0 ms; builders floor 0 ms, write 4 ms, surface 0 ms (wall)
+[15:45:52] [Carving helper/INFO] Seven Stars crater cut 0 whole sections and 186229 rim blocks out of 375 chunks in 249 ms
+[15:45:52] [Carving helper/INFO] [carve-timer] Seven Stars crater: load 0 ms, floor 10 ms, write 107 ms, surface 8 ms, relight 3 ms, worst tick 112 ms
+[15:45:52] [Carving helper/INFO] [carve-timer] Seven Stars crater built ahead: 286 chunks swapped in, 14 cut on the spot; server thread copies 29 ms, swaps 0 ms; builders floor 0 ms, write 26 ms, surface 0 ms (wall)
+[15:45:53] [Carving helper/INFO] Seven Stars crater cut 0 whole sections and 129122 rim blocks out of 281 chunks in 127 ms
+[15:45:53] [Carving helper/INFO] [carve-timer] Seven Stars crater: load 0 ms, floor 7 ms, write 12 ms, surface 17 ms, relight 1 ms, worst tick 30 ms
+[15:45:53] [Carving helper/INFO] [carve-timer] Seven Stars crater built ahead: 209 chunks swapped in, 7 cut on the spot; server thread copies 31 ms, swaps 0 ms; builders floor 0 ms, write 16 ms, surface 0 ms (wall)
+[15:45:54] [Carving helper/INFO] Seven Stars crater cut 0 whole sections and 178219 rim blocks out of 352 chunks in 130 ms
+[15:45:54] [Carving helper/INFO] [carve-timer] Seven Stars crater: load 0 ms, floor 8 ms, write 11 ms, surface 8 ms, relight 4 ms, worst tick 30 ms
+[15:45:54] [Carving helper/INFO] [carve-timer] Seven Stars crater built ahead: 268 chunks swapped in, 12 cut on the spot; server thread copies 27 ms, swaps 0 ms; builders floor 0 ms, write 24 ms, surface 0 ms (wall)
+[15:45:55] [Carving helper/INFO] Seven Stars line cut 0 whole sections and 7146 rim blocks out of 448 chunks in 449 ms
+[15:45:55] [Carving helper/INFO] [carve-timer] Seven Stars line: load 0 ms, floor 8 ms, write 14 ms, surface 14 ms, relight 6 ms, worst tick 30 ms
+[15:45:55] [Carving helper/INFO] [carve-timer] Seven Stars line built ahead: 77 chunks swapped in, 0 cut on the spot; server thread copies 21 ms, swaps 0 ms; builders floor 0 ms, write 53 ms, surface 0 ms (wall)
+[15:45:55] [Carving helper/INFO] Seven Stars line cut 0 whole sections and 8991 rim blocks out of 335 chunks in 409 ms
+[15:45:55] [Carving helper/INFO] [carve-timer] Seven Stars line: load 0 ms, floor 3 ms, write 7 ms, surface 1 ms, relight 5 ms, worst tick 8 ms
+[15:45:55] [Carving helper/INFO] [carve-timer] Seven Stars line built ahead: 56 chunks swapped in, 1 cut on the spot; server thread copies 8 ms, swaps 0 ms; builders floor 0 ms, write 30 ms, surface 0 ms (wall)
+[15:45:56] [Carving helper/INFO] Seven Stars line cut 0 whole sections and 25530 rim blocks out of 836 chunks in 952 ms
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line: load 3 ms, floor 6 ms, write 11 ms, surface 2 ms, relight 5 ms, worst tick 13 ms
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line built ahead: 101 chunks swapped in, 6 cut on the spot; server thread copies 11 ms, swaps 0 ms; builders floor 0 ms, write 28 ms, surface 0 ms (wall)
+[15:45:56] [Carving helper/INFO] Seven Stars line cut 0 whole sections and 12664 rim blocks out of 438 chunks in 425 ms
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line: load 0 ms, floor 4 ms, write 5 ms, surface 2 ms, relight 3 ms, worst tick 12 ms
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line built ahead: 74 chunks swapped in, 0 cut on the spot; server thread copies 10 ms, swaps 0 ms; builders floor 0 ms, write 8 ms, surface 0 ms (wall)
+[15:45:56] [Carving helper/INFO] Seven Stars line cut 0 whole sections and 40747 rim blocks out of 1302 chunks in 975 ms
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line: load 4 ms, floor 10 ms, write 14 ms, surface 3 ms, relight 7 ms, worst tick 20 ms
+[15:45:56] [Carving helper/INFO] Seven Stars line cut 0 whole sections and 0 rim blocks out of 324 chunks in 515 ms
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line: load 0 ms, floor 3 ms, write 6 ms, surface 1 ms, relight 3 ms, worst tick 10 ms
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line built ahead: 60 chunks swapped in, 0 cut on the spot; server thread copies 8 ms, swaps 0 ms; builders floor 0 ms, write 12 ms, surface 0 ms (wall)
+[15:45:56] [Carving helper/INFO] [carve-timer] Seven Stars line built ahead: 127 chunks swapped in, 0 cut on the spot; server thread copies 14 ms, swaps 0 ms; builders floor 0 ms, write 13 ms, surface 0 ms (wall)
+[15:45:57] [Carving helper/INFO] Seven Stars line cut 0 whole sections and 16825 rim blocks out of 653 chunks in 695 ms
+[15:45:57] [Carving helper/INFO] [carve-timer] Seven Stars line: load 1 ms, floor 5 ms, write 9 ms, surface 2 ms, relight 3 ms, worst tick 15 ms
+[15:45:57] [Carving helper/INFO] [carve-timer] Seven Stars line built ahead: 90 chunks swapped in, 0 cut on the spot; server thread copies 11 ms, swaps 0 ms; builders floor 0 ms, write 34 ms, surface 0 ms (wall)
