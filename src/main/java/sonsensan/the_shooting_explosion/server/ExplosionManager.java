@@ -36,8 +36,8 @@ public final class ExplosionManager {
     private static final List<ActiveExplosion> ACTIVE = new ArrayList<>();
     private static final AtomicInteger NEXT_ID = new AtomicInteger(1);
 
-    private static final double CHARGE_SECONDS = 6.0;
-    private static final double TOTAL_SECONDS = 12.5;
+    private static final double CHARGE_SECONDS = 12.0;
+    private static final double TOTAL_SECONDS = 19.0;
     private static final double SYNC_RANGE_SQR = 512.0 * 512.0;
 
     private ExplosionManager() {}
@@ -71,6 +71,7 @@ public final class ExplosionManager {
 
         ExplosionPacket packet = new ExplosionPacket(
                 castId,
+                player.getUUID(),
                 target.x, target.y, target.z,
                 casterPos.x, casterPos.y, casterPos.z,
                 radius,

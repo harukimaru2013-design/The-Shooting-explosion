@@ -7,11 +7,14 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.phys.Vec3;
 import sonsensan.the_shooting_explosion.The_shooting_explosion;
 
+import java.util.UUID;
+
 /**
  * Network packet synchronizing a cast of SS-07 Explosion from server to nearby clients.
  */
 public record ExplosionPacket(
         int castId,
+        UUID casterId,
         double targetX,
         double targetY,
         double targetZ,
@@ -35,6 +38,7 @@ public record ExplosionPacket(
 
     public static void encode(ExplosionPacket pkt, FriendlyByteBuf buf) {
         buf.writeVarInt(pkt.castId);
+        buf.writeUUID(pkt.casterId);
         buf.writeDouble(pkt.targetX);
         buf.writeDouble(pkt.targetY);
         buf.writeDouble(pkt.targetZ);
@@ -49,6 +53,7 @@ public record ExplosionPacket(
     public static ExplosionPacket decode(FriendlyByteBuf buf) {
         return new ExplosionPacket(
                 buf.readVarInt(),
+                buf.readUUID(),
                 buf.readDouble(),
                 buf.readDouble(),
                 buf.readDouble(),

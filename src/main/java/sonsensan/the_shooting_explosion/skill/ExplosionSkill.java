@@ -51,7 +51,7 @@ public enum ExplosionSkill implements Skill {
 
     @Override
     public int duration() {
-        return 250;
+        return 380;
     }
 
     @Override
