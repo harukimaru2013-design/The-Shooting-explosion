@@ -17,7 +17,8 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
-import net.neoforged.neoforge.common.NeoForge;import sonsensan.the_shooting_explosion.The_shooting_explosion;
+import net.neoforge.common.NeoForge;
+import sonsensan.the_shooting_explosion.The_shooting_explosion;
 import sonsensan.the_shooting_explosion.net.ExplosionPacket;
 import sonsensan.the_shooting_explosion.skill.ExplosionSkill;
 
