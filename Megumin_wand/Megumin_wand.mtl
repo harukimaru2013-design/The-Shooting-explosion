@@ -1,0 +1,11 @@
+newmtl Wand
+Kd 1 1 1
+d 1
+illum 2
+map_Kd images/Wand_Base_Color.png
+map_Bump images/Wand_Normal_DirectX.png
+Ks 1 1 1
+Ns 0
+map_Ks images/Wand_Height.png
+map_Ns images/Wand_Roughness.png
+
